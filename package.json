@@ -1,0 +1,17 @@
+{
+  "name": "leona-template",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-vercel": "^7",
+    "@sveltejs/kit": "^3.4.1",
+    "@sveltejs/vite-plugin-svelte": "^7",
+    "svelte": "^5.57.1",
+    "vite": "^8.0.12"
+  }
+}
