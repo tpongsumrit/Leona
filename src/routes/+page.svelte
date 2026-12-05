@@ -1,4 +1,5 @@
 <script>
+  import Story from '../lib/Story.svelte';
   import Opening from '../lib/Opening.svelte';
   import { site } from '../lib/site.js';
 </script>
@@ -8,6 +9,7 @@
   <img src={site.hero} alt={site.heroAlt} fetchpriority="high" />
   <div><h1>{site.name}</h1><p>{site.subtitle}</p></div>
 </section>
+<Story />
 <style>
   .hero { position: relative; isolation: isolate; min-height: 78svh; display: flex; align-items: end; padding: 6vw; overflow: hidden; }
   .hero img { position: absolute; z-index: -2; inset: 0 0 0 auto; width: 75%; height: 100%; object-fit: cover; }
