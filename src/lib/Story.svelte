@@ -1,8 +1,11 @@
+<script>
+  import BlurText from './BlurText.svelte';
+</script>
 <section aria-label="Studio journal">
-  <blockquote>“A little distance changes the way a shape looks.”</blockquote>
+  <blockquote><BlurText text="“A little distance changes the way a shape looks.”" /></blockquote>
   <figure>
     <img src="/art/solstice" alt="Copper and amber curves meeting a pale disk" loading="lazy" width="720" height="960" />
-    <figcaption><h2>Late light</h2><p>A study of warm paper, a low sun, and the line where two colors meet.</p></figcaption>
+    <figcaption><h2><BlurText text="Late light" /></h2><p>A study of warm paper, a low sun, and the line where two colors meet.</p></figcaption>
   </figure>
 </section>
 <style>
