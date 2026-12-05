@@ -1,12 +1,5 @@
-import { art } from './art.js';
+import { demoCollections } from './demo.js';
 
-const groups = [
-  ['horizons', 'Horizons', ['orchard', 'tide', 'dusk']],
-  ['pigments', 'Pigments', ['solstice', 'clay', 'ochre']],
-  ['surfaces', 'Surfaces', ['lichen', 'chalk', 'lagoon']]
-];
-
-export const collections = groups.map(([slug, title, ids]) => {
-  const items = ids.map(id => art.find(item => item.id === id));
-  return { slug, title, cover: items[0].img, items };
-});
+// Only this generated local catalog can override the public demo.
+const local = import.meta.glob('./generated/albums.json', { eager: true, import: 'default' });
+export const collections = local['./generated/albums.json'] ?? demoCollections;

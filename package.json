@@ -5,12 +5,15 @@
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "photos:sync": "node scripts/photos.mjs",
+    "prebuild": "node scripts/photos.mjs --check"
   },
   "devDependencies": {
     "@sveltejs/adapter-vercel": "^7",
     "@sveltejs/kit": "^3.4.1",
     "@sveltejs/vite-plugin-svelte": "^7",
+    "sharp": "^0.35.6",
     "svelte": "^5.57.1",
     "vite": "^8.0.12"
   }
