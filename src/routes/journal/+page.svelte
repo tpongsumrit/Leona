@@ -7,10 +7,10 @@
   <h1>Journal</h1>
   <div class="covers">
     {#each collections as album, i}
-      <button type="button" class:active={i === active} onfocus={() => active = i}
-        onpointerenter={() => active = i} onclick={() => active = i}>
+      <a href={'/journal/' + album.slug} class:active={i === active} onfocus={() => active = i}
+        onpointerenter={() => active = i}>
         <img src={album.cover} alt="" /><span>{album.title}</span>
-      </button>
+      </a>
     {/each}
   </div>
 </section>
